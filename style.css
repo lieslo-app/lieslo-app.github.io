@@ -104,3 +104,9 @@ html.sys body{font-family:system-ui,-apple-system,"Segoe UI","Noto Sans",sans-se
 html.sys h1,html.sys h2{letter-spacing:0}
 [dir="rtl"] .langs ul{text-align:start}
 @media (max-width:600px){.langs ul{columns:1}nav.main .langs li a{font-size:15px}}
+/* long menu names (e.g. Thai, Hindi) must not push the header off screen */
+header.top .brand{flex:none}
+nav.main{min-width:0;justify-content:flex-end}
+nav.main>a{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.langs{flex:none}
+@media (max-width:600px){.langs ul{position:fixed;top:72px;inset-inline:16px;width:auto;max-width:none;max-height:calc(100vh - 96px);columns:2}nav.main .langs li a{white-space:normal}}
