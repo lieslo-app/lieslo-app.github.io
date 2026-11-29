@@ -9,7 +9,12 @@ Hier darf nichts Geheimes hinein: kein Code der App, keine Schlüssel, keine Pas
 
 ## So änderst du die Website
 
-1. Datei in diesem Ordner ändern (z. B. `index.html`).
+**Seit 1.7.1 werden die Seiten erzeugt** (Sprachen in eigenen Ordnern, z. B. `/fr/help.html`). Nicht die HTML-Dateien hier ändern,
+sondern die Texte im App-Projekt: `BenachrichtigungsAppwerkzeugewebsite	exte<sprache>` (Menünamen kommen als Platzhalter
+direkt aus den `strings.xml` der App). Danach im App-Projekt `node werkzeuge/website/bauen.js` ausführen – das Skript schreibt
+alle Seiten hierher und prüft Links. Nur `style.css`, `icon.svg`, `fonts/` und `en/index.html` sind von Hand.
+
+1. Texte ändern und bauen (siehe oben).
 2. PowerShell in diesem Ordner öffnen und eingeben:
 
    ```
@@ -22,7 +27,8 @@ Hier darf nichts Geheimes hinein: kein Code der App, keine Schlüssel, keine Pas
 
 ## Gut zu wissen
 
-- **Englisch ist Standard.** Jede Seite gibt es einzeln je Sprache, der Knopf oben rechts wechselt zum Gegenstück.
+- **Englisch ist Standard.** Jede Seite gibt es einzeln je Sprache, die Sprachauswahl oben rechts (Weltkugel) wechselt zum Gegenstück.
+  Andere Sprachen: `/<code>/index.html`, `/<code>/help.html`, `/<code>/privacy.html` (Codes wie in `Links.kt` der App). Impressum nur DE/EN.
   Englisch: `index.html`, `en/help.html`, `en/privacy.html`, `en/legal-notice.html`, `404.html`.
   Deutsch: `de/index.html`, `hilfe.html`, `datenschutz.html`, `impressum.html`.
   Änderungen an Hilfe, Datenschutz oder Impressum immer in **beiden** Sprachen machen.
