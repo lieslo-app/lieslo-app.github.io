@@ -98,7 +98,7 @@ nav.main .langs li a{display:block;padding:8px 12px;border-radius:10px;color:var
 nav.main .langs li a:hover{background:var(--soft)}
 nav.main .langs li a[aria-current]{font-weight:800;color:var(--indigo)}
 .langlist{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:6px 16px}
-.doc .note{margin:16px 0 8px;font-size:15px}
+.doc .note{margin:40px 0 0;font-size:15px}
 /* scripts Figtree doesn't cover: system font */
 html.sys body{font-family:system-ui,-apple-system,"Segoe UI","Noto Sans",sans-serif}
 html.sys h1,html.sys h2{letter-spacing:0}
