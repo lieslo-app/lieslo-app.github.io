@@ -35,8 +35,8 @@ schreibt alle Seiten hierher und prüft Links. Nur `style.css`, `icon.svg`, `fon
   Änderungen an Hilfe, Datenschutz, Impressum oder Nutzungsbedingungen immer in **beiden** Sprachen machen.
 - **Nur Deutsch und Englisch:** Impressum und Nutzungsbedingungen. Die anderen Sprachen verlinken das englische Impressum;
   den Link zu den Nutzungsbedingungen gibt es nur in der deutschen und englischen Fußzeile.
-- **Nutzungsbedingungen sind ein Entwurf** (Kasten „Entwurf – nicht rechtlich geprüft“). Solange das so ist, haben sie `noindex`
-  und stehen nicht in der `sitemap.xml`. Fällt der Vermerk weg, im Bau-Skript die markierte Stelle anpassen.
+- **Nutzungsbedingungen sind fertig** (seit 03.12.2026, ohne Vermerk „Entwurf“). Sie sind für Suchmaschinen freigegeben
+  und stehen in der `sitemap.xml`. Maßgeblich ist die deutsche Fassung.
 - Diese Adressen öffnet die App 1.5.2 fest, nicht umbenennen: `datenschutz.html`, `datenschutz.html#en`,
   `hilfe.html`, `en/help.html`. `#en` leitet ein Mini-Skript in `datenschutz.html` auf `en/privacy.html` weiter
   (genauso `impressum.html#en`). `en/index.html` leitet nur noch auf `/` weiter.
