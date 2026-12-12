@@ -4,6 +4,7 @@ Adresse: https://lieslo-app.github.io (Englisch, Deutsch unter `/de/`)
 Datenschutz: https://lieslo-app.github.io/en/privacy.html (Englisch) · https://lieslo-app.github.io/datenschutz.html (Deutsch)
 Impressum: https://lieslo-app.github.io/en/legal-notice.html (Englisch) · https://lieslo-app.github.io/impressum.html (Deutsch)
 Nutzungsbedingungen: https://lieslo-app.github.io/en/terms.html (Englisch) · https://lieslo-app.github.io/de/nutzungsbedingungen.html (Deutsch)
+Presse: https://lieslo-app.github.io/en/press.html (Englisch) · https://lieslo-app.github.io/de/press.html (Deutsch)
 
 Die Seite liegt bei GitHub Pages (Organisation `lieslo-app`, Repository `lieslo-app.github.io`, öffentlich).
 Hier darf nichts Geheimes hinein: kein Code der App, keine Schlüssel, keine Passwörter.
@@ -13,7 +14,8 @@ Hier darf nichts Geheimes hinein: kein Code der App, keine Schlüssel, keine Pas
 **Seit 1.7.1 werden die Seiten erzeugt** (Sprachen in eigenen Ordnern, z. B. `/fr/help.html`). Nicht die HTML-Dateien hier ändern,
 sondern die Texte im App-Projekt: `BenachrichtigungsApp\werkzeuge\website\texte\<sprache>` (Menünamen kommen als Platzhalter
 direkt aus den `strings.xml` der App). Danach im Ordner des App-Projekts `node werkzeuge/website/bauen.js` ausführen – das Skript
-schreibt alle Seiten hierher und prüft Links. Nur `style.css`, `icon.svg`, `fonts/`, `en/index.html` und diese Datei sind von Hand.
+schreibt alle Seiten hierher und prüft Links. Nur `style.css`, `icon.svg`, `fonts/`, `en/index.html` und diese Datei sind von Hand. Den Ordner `press/` erzeugt
+`python -I werkzeuge/website/presse.py` (vor `bauen.js` ausführen).
 
 1. Texte ändern und bauen (siehe oben).
 2. PowerShell in diesem Ordner öffnen und eingeben:
@@ -33,8 +35,13 @@ schreibt alle Seiten hierher und prüft Links. Nur `style.css`, `icon.svg`, `fon
   Englisch: `index.html`, `en/help.html`, `en/privacy.html`, `en/legal-notice.html`, `en/terms.html`, `404.html`.
   Deutsch: `de/index.html`, `hilfe.html`, `datenschutz.html`, `impressum.html`, `de/nutzungsbedingungen.html`.
   Änderungen an Hilfe, Datenschutz, Impressum oder Nutzungsbedingungen immer in **beiden** Sprachen machen.
-- **Nur Deutsch und Englisch:** Impressum und Nutzungsbedingungen. Die anderen Sprachen verlinken das englische Impressum;
-  den Link zu den Nutzungsbedingungen gibt es nur in der deutschen und englischen Fußzeile.
+- **Nur Deutsch und Englisch:** Impressum, Nutzungsbedingungen und Presse-Seite. Die anderen Sprachen verlinken das englische Impressum;
+  die Links zu Nutzungsbedingungen und Presse gibt es nur in der deutschen und englischen Fußzeile.
+- **Presse-Seite** (`en/press.html`, `de/press.html`): Kurztext, Fakten, Bilder, Pressepaket (ZIP) und Kontakt.
+  Bilder und ZIP liegen in `press/` und kommen aus den Store-Bildern (`Lieslo-Store`) und dem App-Symbol.
+  Der Text im ZIP wird aus der Seite erzeugt. Ändern sich Version, Preis, Starttermin oder Store-Bilder:
+  Texte anpassen, erst `presse.py`, dann `bauen.js` ausführen. Der Store-Knopf folgt dem Schalter `STORE_STUFE`
+  (Link mit `utm_source=presse`).
 - **Nutzungsbedingungen sind fertig** (seit 03.12.2026, ohne Vermerk „Entwurf“). Sie sind für Suchmaschinen freigegeben
   und stehen in der `sitemap.xml`. Maßgeblich ist die deutsche Fassung.
 - Diese Adressen öffnet die App 1.5.2 fest, nicht umbenennen: `datenschutz.html`, `datenschutz.html#en`,
