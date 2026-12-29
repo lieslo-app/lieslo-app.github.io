@@ -16,6 +16,8 @@ sondern die Texte im App-Projekt: `BenachrichtigungsApp\werkzeuge\website\texte\
 direkt aus den `strings.xml` der App). Danach im Ordner des App-Projekts `node werkzeuge/website/bauen.js` ausführen – das Skript
 schreibt alle Seiten hierher und prüft Links. Nur `style.css`, `icon.svg`, `fonts/`, `en/index.html` und diese Datei sind von Hand. Den Ordner `press/` erzeugt
 `python -I werkzeuge/website/presse.py` (vor `bauen.js` ausführen).
+`icon-48.png`, `icon-192.png`, `apple-touch-icon.png` und die Vorschaubilder in `share/` erzeugt `python -I werkzeuge/website/bilder.py`
+(nur nötig, wenn sich App-Symbol oder Banner-Texte ändern; dauert einige Minuten).
 
 1. Texte ändern und bauen (siehe oben).
 2. PowerShell in diesem Ordner öffnen und eingeben:
@@ -42,6 +44,9 @@ schreibt alle Seiten hierher und prüft Links. Nur `style.css`, `icon.svg`, `fon
   Der Text im ZIP wird aus der Seite erzeugt. Ändern sich Version, Preis, Starttermin oder Store-Bilder:
   Texte anpassen, erst `presse.py`, dann `bauen.js` ausführen. Der Store-Knopf folgt dem Schalter `STORE_STUFE`
   (Link mit `utm_source=presse`).
+- **Vorschaubild für geteilte Links:** Wer einen Link in WhatsApp, Instagram usw. teilt, sieht `share/<sprache>.jpg` (1200 × 630)
+  mit Titel und Beschreibung der Seite. Messenger merken sich die alte Vorschau oft eine Weile.
+- **Store-Knopf:** Seit dem 29.12.2026 steht `STORE_STUFE` auf `live` (Lieslo ist bei Google Play).
 - **Nutzungsbedingungen sind fertig** (seit 03.12.2026, ohne Vermerk „Entwurf“). Sie sind für Suchmaschinen freigegeben
   und stehen in der `sitemap.xml`. Maßgeblich ist die deutsche Fassung.
 - Diese Adressen öffnet die App 1.5.2 fest, nicht umbenennen: `datenschutz.html`, `datenschutz.html#en`,
